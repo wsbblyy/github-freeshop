@@ -1,6 +1,6 @@
 # GitHub FreeShop
 
-Parcourez GitHub comme une boutique d'applications — explorez, recherchez et découvrez **plus de 1,74 million** de vrais projets open source.
+Parcourez GitHub comme une boutique d'applications : l'aperçu du projet est visible dès l'ouverture, et s'il existe un installateur, vous pouvez le télécharger directement depuis la carte.
 
 Accéder au site : **[https://github.aiserng.com](https://github.aiserng.com)**
 
@@ -8,54 +8,55 @@ Accéder au site : **[https://github.aiserng.com](https://github.aiserng.com)**
 
 ---
 
-## Aperçus de l'interface
+## Ce que vous pouvez faire ici
 
-### Accueil · Mode clair (Material You)
-![GitHub FreeShop Accueil Français Mode Clair](images/fr/home-light.png)
+### Les cartes affichent l'aperçu et le bouton « Télécharger »
+![Les cartes affichent l'aperçu et le bouton « Télécharger »](images/fr/browse-preview-download.png)
 
-### Accueil · Mode sombre (Material You)
-![GitHub FreeShop Accueil Français Mode Sombre](images/fr/home-dark.png)
+Sur la page d'accueil, les cartes montrent de vraies captures et des aperçus de démonstration. Inutile d'ouvrir chaque dépôt pour fouiller le README. Si le projet propose des installateurs de Release, la carte affiche aussi le bouton **Télécharger**.
 
-### Page détail et aperçu intelligent (`mrdoob/three.js`)
-![GitHub FreeShop Page Détail Français](images/fr/detail.png)
+### Téléchargement direct de l'installateur par plateforme en un clic
+![Téléchargement direct de l'installateur par plateforme en un clic](images/fr/quick-download.png)
+
+Un clic sur **Télécharger** ouvre tout de suite une fenêtre de téléchargement rapide. Les installateurs sont classés par Windows / macOS / Linux, avec l'architecture et la taille, et chacun est un lien direct.
+
+### Page de détail avec aperçu visuel et informations regroupées
+![Page de détail avec aperçu visuel et informations regroupées](images/fr/detail-preview.png)
+
+La page de détail rassemble l'image d'aperçu, les Stars / Forks, les démos en ligne, ainsi que les liens vers le dépôt GitHub et le site officiel. Vous voyez à quoi ressemble le projet avant d'aller plus loin ou de le télécharger.
 
 ---
 
 ## Pourquoi GitHub FreeShop
 
-GitHub regorge d'excellents projets open source, mais y flâner reste fastidieux : la recherche oblige à deviner les bons mots-clés, parcourir des descriptions en anglais fatigue vite, et ouvrir une liste Awesome vous place devant un mur interminable de liens.
+GitHub regorge de bons projets open source, mais les parcourir reste pénible : la recherche oblige à deviner les mots-clés, voir à quoi ressemble un projet demande d'ouvrir son README, et trouver un installateur demande de chercher dans les Releases.
 
-**GitHub FreeShop** indexe en continu de vrais dépôts GitHub, les classe par catégories, extrait leurs aperçus visuels et les présente dans une interface fluide façon boutique d'applications — pensée aussi bien pour les humains que pour les assistants IA.
+**GitHub FreeShop** indexe de vrais projets open source, les classe et leur ajoute des aperçus. Quand un projet peut être téléchargé, la carte propose directement le téléchargement.
 
 ---
 
-## Fonctionnalités clés
+## Points forts
 
-### 1. Catalogue en direct et 20 catégories dédiées
-- **Plus de 1 747 000** dépôts GitHub réels indexés (**168,7 M+ Stars**, **26,8 M+ Forks**), maintenus à jour par synchronisation incrémentale multi-sources.
-- **20 catégories** : IA & LLMs (128k+), Outils Dev (128k+), Données & Automatisation (79k+), Productivité & Bureau (57k+), Web & Frontend (48k+), Backend & Infra (37k+), Sécurité & Réseau (22k+), Finance (16k+), Listes Awesome (13,9k+), Jeux, Médias et design, Entreprise et gestion, Apprentissage et tutoriels, IoT et matériel, Trading, Social et communication, UI & Composants, OS et système, Science et recherche, et Autres Open Source.
-- Tri par **Tendances**, **Plus d'étoiles**, **Âge du projet** ou **Mis à jour récemment**.
+### 1. Des aperçus dès l'ouverture
+- Les cartes et les pages de détail affichent de vraies captures, des vidéos de démonstration et des liens de démo en ligne.
+- **Plus de 53 900** projets ont déjà des aperçus, des vidéos ou des liens de démo en cache.
+- Les aperçus viennent du README et du site officiel. Les images de partage et les captures nettes sont privilégiées, tandis que les petites icônes et les vignettes inutiles sont écartées.
 
-### 2. Recherche IA intelligente en streaming
-- Posez votre question en langage naturel et suivez en temps réel le raisonnement de l'IA : analyse d'intention, mots-clés principaux, expansion sémantique et classement par pertinence.
-- Les correspondances exactes sur le nom du dépôt ou `owner/repo` sont automatiquement mises en tête.
+### 2. Télécharger l'installateur depuis la carte
+- Si un projet a une Release utilisable, sa carte affiche le bouton **Télécharger**. Il n'est pas nécessaire d'ouvrir d'abord la page de détail.
+- La fenêtre de téléchargement rapide classe les fichiers par **Windows / macOS / Linux** et propose des liens directs avec l'architecture et la taille.
+- Les projets sans installateur n'affichent pas ce bouton.
 
-### 3. Extraction intelligente des démos et aperçus
-- **Plus de 53 700** projets disposent déjà d'aperçus visuels, de vidéos ou de liens de démo en cache.
-- Extrait les images depuis le README et le site officiel du projet : détection de `og:image` / `twitter:image` et des variantes haute définition `srcset`, échantillonnage par motif d'URL pour ignorer les grilles de petites vignettes, et vérification des dimensions via en-têtes HTTP `Range`.
+### 3. Recherche sémantique par IA
+- Décrivez ce que vous cherchez en langage naturel. La recherche affiche en direct l'analyse de la demande, l'extraction des mots-clés, l'élargissement aux termes proches et le classement.
+- Les noms de dépôt exacts et les correspondances `owner/repo` sont placés en premier.
+- Les doublons dus à un renommage ou à un transfert sont fusionnés automatiquement, par exemple `zeit/next.js` → `vercel/next.js` et `shadcn/ui` → `shadcn-ui/ui`. Seul le dépôt actuel reste dans les résultats.
 
-### 4. Interface Material 3 / Material You et micro-interactions
-- **5 palettes dynamiques + bascule clair/sombre par onde radiale** : thèmes Violet, Ocean Blue, Emerald, Rose et Monochrome avec transition radiale plein écran depuis le bouton.
-- **Onglets de tri magnétiques** : pilule animée par physique à ressort et navigation au clavier.
-- **Indicateur dynamique IA (Dynamic Notch)** : capsule flottante affichant l'avancement en direct de la recherche IA en streaming, puis se refermant automatiquement.
-- **Lightbox vitrée avec zoom** : survolez une vignette pour afficher les actions rapides ; cliquez pour ouvrir le visualiseur plein écran avec zoom 100 %–400 %, déplacement à la souris, navigation galerie et copie du lien.
-- **Pied de page ASCII interactif** : bannière pleine largeur `GITHUB FREESHOP` qui ondule et se décode au survol dans la couleur du thème actif.
-
-### 5. Listes Awesome dépliées, dédoublonnage et rafraîchissement silencieux
-- **Listes Awesome en cartes** : **plus de 13 900** dépôts Awesome transformés en cartes claires, dans l'ordre exact du README d'origine.
-- **Dédoublonnage automatique des dépôts renommés/transférés** : table d'alias fusionnant proprement les migrations (ex. `zeit/next.js` → `vercel/next.js`, `shadcn/ui` → `shadcn-ui/ui`, `comfyanonymous/ComfyUI` → `Comfy-Org/ComfyUI`).
-- **6 langues + traduction à la demande** : interface complète en chinois, anglais, japonais, coréen, espagnol et français, avec traduction automatique des descriptions et retour à l'original en un clic.
-- **Rafraîchissement silencieux toutes les 30 s** : mise à jour discrète en arrière-plan sans réorganiser les cartes ni perturber votre lecture.
+### 4. Listes Awesome, six langues et API gratuite
+- **Plus de 13 900** listes Awesome sont transformées en cartes, dans l'ordre du README d'origine.
+- L'interface existe en chinois, anglais, japonais, coréen, espagnol et français. Les descriptions sont traduites à la demande, et vous pouvez revenir au texte original.
+- **Plus de 1,74 million** de dépôts réels sont indexés (**plus de 169,2 millions de Stars**, **plus de 26,9 millions de Forks**) dans 20 catégories, triables par tendance, étoiles, ancienneté et mise à jour récente.
+- Une API gratuite, un Agent Skill et un endpoint MCP permettent aux scripts et aux assistants IA de chercher dans le même catalogue.
 
 ---
 

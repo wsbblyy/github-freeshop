@@ -1,6 +1,6 @@
 # GitHub FreeShop
 
-Browse GitHub like an app store — explore, search, and discover **1.74M+** real open-source projects.
+Browse GitHub like an app store — see project previews right away, and download installers straight from the card when a project has them.
 
 Live site: **[https://github.aiserng.com](https://github.aiserng.com)**
 
@@ -8,54 +8,55 @@ Live site: **[https://github.aiserng.com](https://github.aiserng.com)**
 
 ---
 
-## Screenshots
+## What you can do here
 
-### Homepage · Light Mode (Material You)
-![GitHub FreeShop English Homepage Light Mode](images/en/home-light.png)
+### Cards show real previews and a Download button
+![Cards show real previews and a Download button](images/en/browse-preview-download.png)
 
-### Homepage · Dark Mode (Material You)
-![GitHub FreeShop English Homepage Dark Mode](images/en/home-dark.png)
+The homepage shows real product screenshots and demo previews on the cards, so you do not have to open each repository and dig through its README. Projects with release installers also get a **Download** button right on the card.
 
-### Project Detail & Smart Demo Preview (`mrdoob/three.js`)
-![GitHub FreeShop English Project Detail](images/en/detail.png)
+### Download installers by platform in one click
+![Download installers by platform in one click](images/en/quick-download.png)
+
+Click **Download** on a card and a quick-download window opens immediately. Installers are grouped by Windows / macOS / Linux, with architecture and file size, and each one is a direct download link.
+
+### Project details with a visual preview and the key links
+![Project details with a visual preview and the key links](images/en/detail-preview.png)
+
+The detail page puts the preview image, Stars / Forks, live demos, and the GitHub and website links together, so you can see what a project looks like before you go further or download it.
 
 ---
 
 ## Why GitHub FreeShop
 
-GitHub is packed with incredible open-source projects, yet casual discovery is still surprisingly clunky: search forces you to guess exact keywords, skimming endless READMEs takes time, and opening an Awesome list drops you in front of a massive wall of raw links.
+GitHub is full of great open-source projects, but browsing them is still awkward: search makes you guess keywords, English descriptions take time to skim, checking what a project looks like means opening its README, and finding an installer means hunting through Releases.
 
-**GitHub FreeShop** continuously indexes real GitHub repositories, organizes them into clear categories, extracts visual previews, and wraps everything in a fast, browsable storefront — built for both humans and AI assistants.
+**GitHub FreeShop** indexes real open-source projects, sorts them into categories, and attaches previews. When a project can be downloaded, the card itself offers the download.
 
 ---
 
-## Key Features
+## Key features
 
-### 1. Live Catalog & 20 Curated Categories
-- **1,747,000+** real GitHub repositories indexed (**168.7M+ Stars**, **26.8M+ Forks**), kept fresh via continuous multi-source incremental sync.
-- **20 curated categories**: AI & LLMs (128k+), Dev Tools (128k+), Data & Automation (79k+), Productivity & Desktop (57k+), Web & Frontend (48k+), Backend & Infra (37k+), Security & Networking (22k+), Finance (16k+), Awesome Lists (13.9k+), Games, Media & Design, Business & Management, Learning & Tutorials, IoT & Hardware, Trading, Social & Communication, UI & Components, OS & System, Science & Research, and Other Open Source.
-- Sort by **Trending**, **Most Stars**, **Project Age**, or **Recently Updated**.
+### 1. See previews as soon as you open the site
+- Cards and detail pages show real screenshots, demo videos, and live demo links, so you do not have to open repositories one by one.
+- **53,900+** projects already have cached previews, demo videos, or live demo links.
+- Previews are taken from the README and the project website, preferring clear share images and screenshots while skipping tiny icons and useless thumbnails.
 
-### 2. AI Smart Streaming Search
-- Ask in natural language and watch the AI search pipeline stream in real time — parsing intent, extracting anchor terms, expanding keywords, and ranking results.
-- Exact repository names and `owner/repo` matches are boosted to the top automatically.
+### 2. Download installers directly from the card
+- If a project has a usable Release, its card shows a **Download** button. You do not have to open the detail page first.
+- The quick-download window groups files by **Windows / macOS / Linux** and lists direct links with architecture and file size.
+- Projects without installers do not show the button.
 
-### 3. Smart Demo & Preview Extraction
-- **53,700+** projects come with cached visual previews, demo videos, and live links.
-- Extracts preview images from both READMEs and official project websites — recognizing `og:image` / `twitter:image` and high-res `srcset` candidates, sampling by path pattern to skip tiny thumbnail grids, and probing image dimensions via HTTP `Range` headers.
+### 3. AI semantic search
+- Describe what you want in natural language. The search streams its progress: understanding the request, picking keywords, expanding related terms, and ranking results.
+- Exact repository names and `owner/repo` matches are ranked first.
+- Renamed or transferred duplicates are merged automatically, for example `zeit/next.js` → `vercel/next.js` and `shadcn/ui` → `shadcn-ui/ui`, so only the current repository remains.
 
-### 4. Material 3 / Material You UI & Micro-Interactions
-- **5 Dynamic Palettes + Radial-Wave Day/Night Switch**: Violet, Ocean Blue, Emerald, Rose, and Monochrome Material You themes with a full-screen radial-wave light/dark transition.
-- **Magnetic Pill Sort Tabs**: Spring-physics magnetic highlight pill with keyboard navigation.
-- **Dynamic Notch AI Indicator**: A floating activity pill below the header tracks live AI streaming search stages and collapses automatically once done.
-- **Zoomable Pill Hover Lightbox**: Hover any card or detail preview to reveal quick actions; click to open a fullscreen lightbox supporting 100%–400% zoom, drag-to-pan, gallery navigation, and one-click link copy.
-- **Interactive ASCII Wordmark Footer**: Full-width `GITHUB FREESHOP` ASCII banner that ripples and decodes on hover in your active theme color.
-
-### 5. Unpacked Awesome Lists, Repo Deduplication & Silent Refresh
-- **Awesome Lists as Cards**: **13,900+** Awesome repositories unpacked into clean project cards in their original README order.
-- **Renamed/Transferred Repo Deduplication**: Automatic alias mapping merges migrated repos cleanly (e.g., `zeit/next.js` → `vercel/next.js`, `shadcn/ui` → `shadcn-ui/ui`, `comfyanonymous/ComfyUI` → `Comfy-Org/ComfyUI`).
-- **6 Languages + On-Demand Translation**: Full UI localization in Chinese, English, Japanese, Korean, Spanish, and French, with automatic description translation and one-click toggle back to the original text.
-- **30-Second Silent In-Place Refresh**: Background polling refreshes metrics without reshuffling cards or interrupting your scroll position.
+### 4. Awesome lists, six languages, and a free API
+- **13,900+** Awesome lists are unpacked into project cards, kept in the original README order.
+- The interface is available in Chinese, English, Japanese, Korean, Spanish, and French. Descriptions are translated on demand, and you can switch back to the original text.
+- **1,747,000+** real repositories are indexed (**169.2M+ Stars**, **26.9M+ Forks**) across 20 categories, sortable by trending, stars, project age, and recently updated.
+- A free API, Agent Skill, and MCP endpoint let scripts and AI assistants search the same catalog.
 
 ---
 
